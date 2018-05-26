@@ -1,4 +1,4 @@
-**Menu**
+**Wiki**
 
 + [Home](https://github.com/ManaAura/Unreal-SilkRoad/wiki)
 
