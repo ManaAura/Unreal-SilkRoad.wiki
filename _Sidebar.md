@@ -4,4 +4,4 @@
 
 **Unity to Unreal**
 
-+ [Main Terminology](https://github.com/ManaAura/Unreal-SilkRoad/wiki/%5Bun2ue%5D-Main-Terminologies)
++ [Main Terminologies](https://github.com/ManaAura/Unreal-SilkRoad/wiki/%5Bun2ue%5D-Main-Terminologies)
